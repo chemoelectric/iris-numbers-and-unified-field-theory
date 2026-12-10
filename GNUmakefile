@@ -21,9 +21,11 @@ IRIS_NUMBERS_05 = https://archive.org/download/iris-number-system-05-volume-v-sp
 TECH_PAPERS =
 TECH_PAPERS += $(notdir $(TECH_PAPERS_01))
 TECH_PAPERS += $(notdir $(TECH_PAPERS_02))
+TECH_PAPERS += $(notdir $(TECH_PAPERS_03))
 
 TECH_PAPERS_01 = https://archive.org/download/m_res_numerical_analysis_and_statistical_mechanics/m_res_numerical_analysis_and_statistical_mechanics.pdf
 TECH_PAPERS_02 = https://archive.org/download/riemann_hypothesis_concise_proof/riemann_hypothesis_concise_proof.pdf
+TECH_PAPERS_03 = helical_mesh_paragraph_typesetting.pdf
 
 download-things = $(WGET) -N $(1)
 download-iris-numbers = $(call download-things,$(1))
