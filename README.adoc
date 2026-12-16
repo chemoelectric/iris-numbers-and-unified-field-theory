@@ -4,6 +4,25 @@ This work is licensed under a
 link:https://creativecommons.org/licenses/by-nd/4.0/[Creative Commons
 Attribution-NoDerivatives 4.0 International License].
 
+IMPORTANT: I am _renouncing_ the theory of the redshift and so-called
+           “Cosmic Microwave Background” that is given in
+           Volume{nbsp}IV. First, the “Cosmic Microwave Background” is
+           _thermal noise_. It should not be glorified with a name.
+           Never, ever, ever should anyone have even _tried_ to assign
+           it a cause. To do so is a _category error_. Physicists
+           should be ashamed. I know I am. Second, the redshift
+           probably has an utterly simple explanation. The structures
+           in the _visible_ universe indeed are spreading apart
+           uniformly, but so what? This is just the _visible_
+           universe. We can see only as far as the electromagnetic
+           wavepackets are not attenuated to nothingness, and that
+           surely is just a flyspeck’s distance compared to _the
+           unseeable universe_. Our _visible_ universe is just a tiny
+           subdroplet of some ejection from a structure on a much
+           larger scale. It is spreading uniformly merely because it
+           is so very small. We should stop calling it the universe,
+           because it is not so. It is just a flyspeck.
+
 NOTE: Volume I has been completely revised. It now uses Conformal
       Geometric Algebra (CGA) instead of _Cl_(4,1,1). It constructs
       the integers with a straightedge and compass, while also
