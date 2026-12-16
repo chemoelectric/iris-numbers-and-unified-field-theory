@@ -23,11 +23,10 @@ IMPORTANT: I am _renouncing_ the theory of the redshift and so-called
            it is part of an ejection, and it is spreading uniformly
            merely because it is so very small. It may be practically
            microscopic, who knows? We should stop calling it the
-           universe, because it is not so. It is just a flyspeck.
-           (What ridiculous hubris it takes for “modern scientists” to
+           universe, because it is not so. It is just a flyspeck. What
+           ridiculous hubris it takes for “modern scientists” to
            assume this is the entire universe. They even imagine it is
-           covered by a sort of “relativistic” curved space-time
-           dome!)
+           covered by a sort of “relativistic” curved space-time dome!
 
 NOTE: Volume I has been completely revised. It now uses Conformal
       Geometric Algebra (CGA) instead of _Cl_(4,1,1). It constructs
