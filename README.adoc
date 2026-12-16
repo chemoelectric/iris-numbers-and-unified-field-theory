@@ -5,7 +5,7 @@ link:https://creativecommons.org/licenses/by-nd/4.0/[Creative Commons
 Attribution-NoDerivatives 4.0 International License].
 
 IMPORTANT: I am _renouncing_ the theory of the redshift and so-called
-           “Cosmic Microwave Background” that is given in
+           “Cosmic Microwave Background” that currently is given in
            Volume{nbsp}IV. First, the “Cosmic Microwave Background” is
            _thermal noise_. It should not be glorified with a name.
            Never, ever, ever should anyone have even _tried_ to assign
