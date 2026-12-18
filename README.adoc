@@ -4,6 +4,12 @@ This work is licensed under a
 link:https://creativecommons.org/licenses/by-nd/4.0/[Creative Commons
 Attribution-NoDerivatives 4.0 International License].
 
+IMPORTANT: The ACL2 book has been removed. I finally was able to read
+           it and saw that the LLM that helped me create it must have
+           been one of those that was falling apart at the seams
+           without me realizing it. The book was largely textbook
+           material rather than Iris system stuff.
+
 IMPORTANT: I am _renouncing_ the theory of the redshift and so-called
            “Cosmic Microwave Background” that currently is given in
            Volume{nbsp}IV. First, the “Cosmic Microwave Background” is
@@ -45,10 +51,6 @@ A textbook series on a constructive number system that contains as
 part of its structure a unified field theory for physics.
 
 Included also is
-link:https://raw.githubusercontent.com/chemoelectric/iris-numbers-and-unified-field-theory/refs/heads/master/acl2-books/iris_number_system.lisp[an
-ACL2 “book.”] This is a library for the ACL2 proof assistant that is
-written in Common Lisp, and which is much friendlier than most proof
-assistants are. And there is
 link:https://github.com/chemoelectric/iris-numbers-and-unified-field-theory/tree/master/programs[a
 directory of small programs] related to what appears in the volumes.
 Both the ACL2 book and the programs are licensed differently from the
