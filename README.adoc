@@ -22,7 +22,7 @@ electromagnetic medium, you should not have believed them. Eventually
 Albert Einstein did not believe them, and he said so. By then it was
 too late. He had already made the mistake of using Maxwell’s equations
 as mere symbolic toys, not as meaningful mathematics of action by
-direct contact in a medium. By this means (and not by the methods
+direct contact in a medium. In this way (and not by the methods
 usually taught), Einstein derived Special Relativity.
 
 There is a simple reason Special Relativity cannot possibly be
