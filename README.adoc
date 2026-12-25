@@ -63,7 +63,7 @@ the way, has a master’s diploma in electrical engineering. But it was
 given to him by Professor T.{nbsp}Rex at a ceremony attended mainly by
 dinosaurs and small mammals, and he never actually worked as an
 electrical engineer, but as a computing machine making it do
-interesting things person.] It turns out that, once you write
+uninteresting things person.] It turns out that, once you write
 Maxwell’s equations in Conformal Geometric Algebra (an invention from
 computer graphics), taking into account the inertial motion mentioned
 above, you can recover Newton’s law of gravitation. The
