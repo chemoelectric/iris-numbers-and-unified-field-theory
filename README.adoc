@@ -4,6 +4,74 @@ This work is licensed under a
 link:https://creativecommons.org/licenses/by-nd/4.0/[Creative Commons
 Attribution-NoDerivatives 4.0 International License].
 
+== Preface
+
+Much of the following is purposely allowed to let me look like a kook
+to you folk who simply dismiss anyone who challenges conventional
+physics dogma. It seems efficient to get rid of people right away, if
+they have no scientific curiosity in them, which is the majority of
+people who claim to be interested in science. They merely wish to be
+part of a social class. They will even go around saying they “_believe_
+in science,” which is a contradiction.
+
+The first requirement of a scientist is the same as that of an Agatha
+Christie detective: to believe nothing anything one tells you.
+
+When they told you the Michelson-Morley experiment meant there was no
+electromagnetic medium, you should not have believed them. Eventually
+Albert Einstein did not believe them, and he said so. By then it was
+too late. He had already made the mistake of using Maxwell’s equations
+as mere symbolic toys, not as meaningful mathematics of action by
+direct contact in a medium. By this means (and not by the methods
+usually taught), Einstein derived Special Relativity.
+
+There is a simple reason Special Relativity cannot possibly be
+correct: the Twin Paradox. There is nothing paradoxical about
+asymmetric aging as such. As you will see below, it is a perfectly
+natural effect of the electromagnetic field, which experiences
+differences in the rate of activity within it.footnote:[This is the
+_real_ reason the Global Positioning System has to account for what is
+misattributed to “dilation of time.” The parts of the satellites
+simply move at different rates, even at subatomic scales, depending on
+their environments.] Professors of Physics carefully avoid the
+_actual_ Twin Paradox, which is that the _amount_ of asymmetric aging
+depends on the _amount_ of time spent in pure coasting motion. This is
+an effect without a cause, which is philosophically untenable and
+supposed to be against what physicists stand for.footnote:[But, in
+reality, fallacious support of dogma is what wins the Nobel Prize. See
+2022, when John{nbsp}S. Bell’s failure to marginalize “hidden
+variables” as nuisance parameters was honored with a Nobel Prize,
+given to three of his successors.]
+
+Thus I went looking for a proper explanation of the Michelson-Morley
+effect. An explanation is simple. There _is_ an electromagnetic
+medium, the universal electromagnetic field. And _everything_ is made
+of activity in that field. _Everything._
+
+That included the Michelson-Morley interferometer. Therefore the
+interferometer and the light waves moved together inertially and there
+was no “ether wind.” This is equivalent to assuming Einstein’s
+equivalence of inertial mass to an energy content. Inertial mass is
+the kinetic energy of the electromagnetic activity internal to matter.
+
+All of modern physics is wrong. It turns out that, once you write
+Maxwell’s equations in Conformal Geometric Algebra (an invention from
+computer graphics), taking into account the inertial motion mentioned
+above, you can recover Newton’s law of gravitation. The
+proportionality of gravitational mass to inertial mass, and the
+unidirectionality and weakness of gravitation, also are explained.
+
+***
+
+You should be careful when reading. There are known to be errors in
+the books and papers below, but I am just one person with too much on
+his shoulders and cannot keep up. It is better to have _something_ on
+the record than to have _nothing_. In some cases there are better
+texts in draft (and several texts as yet otherwise unpresented) at
+https://github.com/chemoelectric/the-iris-number-system
+
+== Introduction
+
 IMPORTANT: The ACL2 book has been removed. I finally was able to read
            it and saw that the LLM that helped me create it must have
            been one of those that was falling apart at the seams
