@@ -58,8 +58,12 @@ should have been regarded as a clue rather than dismissed, was
 incorrect.] Inertial mass is the kinetic energy of the electromagnetic
 activity internal to matter.
 
-All of modern _fundamental_ physics is wrong. It turns out that, once
-you write Maxwell’s equations in Conformal Geometric Algebra (an
+All of modern _fundamental_ physics is wrong.footnote:[Yours truly, by
+the way, has a master’s degree in electrical engineering. But it was
+given to him by Professor T.{nbsp}Rex at a ceremony attended mainly by
+dinosaurs and small mammals, and he never actually worked as an
+electrical engineer, but as a computer programmer.] It turns out that,
+once you write Maxwell’s equations in Conformal Geometric Algebra (an
 invention from computer graphics), taking into account the inertial
 motion mentioned above, you can recover Newton’s law of gravitation.
 The proportionality of gravitational mass to inertial mass, and the
